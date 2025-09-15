@@ -47,7 +47,7 @@ Before beginning, make sure you have downloaded the necessary files:
 
 	admin.addPeer("enode://cb067e7a5499234ae03c7d752b618ec4ec6c1fc0a77ed6a68b552bd590d8641d2a8e894253ebef714118bf8815b401fe25120ca0b560dd9a29fb7248e12f952f@64.176.72.221:30757")
 
-	admin.addPeer("enode://c45caa675435f850e6d98200c8b977ff2a91594dea311fdac253b01cba37d8f29a1b13aeb3946131ec65a7cfea87e8c96bb133aeca34c26e59a0ea3f06aa8f3f@45.77.231.99:30757")
+	admin.addPeer("enode://7b392e35d6c20276500deefdbb388913920aa599f97297b24a06125fad3589c351cef4e51a2c5fd3c3e733104d53071ac7c25f1734682aaa1af95ac22f78b373@45.77.231.99:30757")
     ```
 
    Adding these peers helps to connect your node with the network for synchronization.
